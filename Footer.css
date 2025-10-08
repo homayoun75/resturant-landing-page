@@ -1,0 +1,33 @@
+.footer{
+     background-color: rgb(54, 150, 145);
+     grid-column: 1/-1;
+     background-color: whitesmoke;
+     border-top: 2px solid yellow;
+     text-align: center;
+     padding: 50px 0;
+     display: grid;
+     grid-template-columns: repeat(3 ,1fr);
+}
+
+ul{
+     list-style-type: none;
+     border-bottom: 2px solid yellow;
+     padding-bottom: 50px;
+}
+
+.head-title{
+     color: goldenrod;
+     padding: 12px;
+     cursor: pointer;
+}
+
+.link-title{
+     padding: 8px;
+     cursor: pointer;
+     transition: all 0.4s;
+}
+
+.link-title:hover{
+     color: goldenrod;
+     margin-left: 5px;
+}

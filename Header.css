@@ -1,0 +1,44 @@
+
+.header{
+    grid-column: 1/-1;
+    background-image: linear-gradient(to bottom, #4d4c4c4f,#000000), url("../img/headerimg.jpg");
+    background-size: cover;  
+    display: grid;
+    grid-template-rows: repeat(3,min-content);
+    gap: 40px;
+    text-align: center;
+    justify-content: center;
+    align-content:center ;
+    font-family: sans-serif;
+    color: white;
+}
+
+.header .Wellcome{
+    font-size: 30px;
+}
+
+.header .name-container{
+    font-size: 40px;
+}
+
+.header .name{
+    color: orange;
+}
+
+.header .order-btn{
+    padding: 25px 15px;
+    background-color: rgba(255, 255, 255,0.1);
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.header .order-btn:hover{
+    background-color: rgba(255, 166, 0,0.6);
+    color: black;
+}
+
+
