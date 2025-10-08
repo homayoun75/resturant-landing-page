@@ -1,1 +1,1 @@
-# resturant-landing-page
+# simple style landing page of resturant
